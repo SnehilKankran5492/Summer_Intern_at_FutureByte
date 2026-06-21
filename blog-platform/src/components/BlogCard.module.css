@@ -1,0 +1,99 @@
+.card {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 24px;
+  transition: all 0.3s ease;
+  background-color: #fff;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  gap: 12px;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #1f2937;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.title:hover {
+  color: #2d5016;
+}
+
+.badge {
+  background-color: #fef08a;
+  color: #78350f;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  white-space: nowrap;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-bottom: 16px;
+}
+
+.excerpt {
+  color: #374151;
+  line-height: 1.6;
+  margin-bottom: 16px;
+  font-size: 0.95rem;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  font-size: 0.75rem;
+  color: #2d5016;
+  text-decoration: none;
+  padding: 4px 8px;
+  background-color: #e8f4e1;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.tag:hover {
+  background-color: #2d5016;
+  color: white;
+}
+
+.readMore {
+  color: #2d5016;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.readMore:hover {
+  color: #1b3a0e;
+}

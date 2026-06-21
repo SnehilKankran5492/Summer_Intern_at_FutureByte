@@ -1,0 +1,65 @@
+.main {
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 32px 20px;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
+  border-radius: 8px;
+}
+
+.header h1 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+  color: #1f2937;
+}
+
+.tag {
+  color: #667eea;
+  font-weight: bold;
+}
+
+.count {
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+.posts {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 40px;
+}
+
+.footer {
+  text-align: center;
+  padding-top: 32px;
+  border-top: 2px solid #e5e7eb;
+}
+
+.backLink {
+  display: inline-block;
+  color: #0066cc;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.backLink:hover {
+  background-color: #eff6ff;
+  color: #0052a3;
+}
+
+@media (max-width: 640px) {
+  .header h1 {
+    font-size: 1.5rem;
+  }
+}
